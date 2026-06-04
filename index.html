@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()">
+  <!--
+    Content Security Policy
+    - frame-ancestors: クリックジャッキング対策。ただし <meta> タグでは CSP 仕様上無視されるため、
+                       ホスティング側で HTTP レスポンスヘッダーに
+                         Content-Security-Policy: frame-ancestors 'none'
+                         X-Frame-Options: DENY
+                       を追加することが必須。
+  -->
+  <meta http-equiv="Content-Security-Policy"
+    content="
+      default-src    'self';
+      script-src     'self';
+      style-src      'self';
+      img-src        'self' data:;
+      font-src       'self';
+      object-src     'none';
+      base-uri       'self';
+      frame-ancestors 'none';
+    ">
+  <title>吉 順太 | 自己紹介サイト</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ヘッダー -->
+  <header id="header">
+    <div class="header-inner">
+      <div class="logo">吉 順太</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#hero" data-i18n="nav-home">ホーム</a></li>
+          <li><a href="#about" data-i18n="nav-about">自己紹介</a></li>
+          <li><a href="#hobbies" data-i18n="nav-hobbies">趣味</a></li>
+          <li><a href="#contact" data-i18n="nav-contact">お問い合わせ</a></li>
+          <li>
+            <button class="theme-toggle" id="theme-toggle" aria-label="ダークモード切り替え">
+              <span class="theme-icon">🌙</span>
+            </button>
+          </li>
+          <li>
+            <button class="lang-toggle" id="lang-toggle" aria-label="Switch to English">EN</button>
+          </li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="メニュー">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ヒーローセクション -->
+  <section id="hero">
+    <div class="hero-content">
+      <p class="hero-greeting" data-i18n="hero-greeting">はじめまして</p>
+      <h1 class="hero-name">吉 <span>順太</span></h1>
+      <p class="hero-job" data-i18n="hero-job">会社員（事務職）</p>
+      <p class="hero-catch" data-i18n="hero-catch">日々の業務を丁寧に。</p>
+      <a href="#about" class="btn-primary" data-i18n="hero-btn">もっと知る</a>
+    </div>
+    <div class="hero-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+  </section>
+
+  <!-- 自己紹介セクション -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title" data-i18n="about-title">自己紹介</h2>
+      <div class="about-grid">
+        <div class="about-avatar">
+          <div class="avatar-circle">
+            <span class="avatar-initial">吉</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <p data-i18n="about-p1">はじめまして、吉 順太（よし じゅんた）と申します。</p>
+          <p data-i18n="about-p2">職業は、事務職です。</p>
+          <p data-i18n="about-p3">趣味は読書やスマホゲームです。休日は近所の散歩でリフレッシュするのが日課です。</p>
+          <div class="profile-cards">
+            <div class="profile-card">
+              <span class="profile-label" data-i18n="profile-name-label">氏名</span>
+              <span class="profile-value" data-i18n="profile-name-value">吉 順太</span>
+            </div>
+            <div class="profile-card">
+              <span class="profile-label" data-i18n="profile-job-label">職業</span>
+              <span class="profile-value" data-i18n="profile-job-value">会社員（事務職）</span>
+            </div>
+            <div class="profile-card">
+              <span class="profile-label" data-i18n="profile-hobby-label">趣味</span>
+              <span class="profile-value" data-i18n="profile-hobby-value">読書 / スマホゲーム / 散歩</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 趣味セクション -->
+  <section id="hobbies" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title" data-i18n="hobbies-title">趣味</h2>
+      <div class="hobbies-grid">
+        <div class="hobby-card" data-hover>
+          <div class="hobby-icon">📚</div>
+          <h3 data-i18n="hobby1-title">読書</h3>
+          <p data-i18n="hobby1-desc">ジャンルを問わず本を読むことが好きです。小説から実用書まで、新しい知識や世界観との出会いを楽しんでいます。</p>
+        </div>
+        <div class="hobby-card" data-hover>
+          <div class="hobby-icon">🎮</div>
+          <h3 data-i18n="hobby2-title">スマホゲーム</h3>
+          <p data-i18n="hobby2-desc">通勤中や休憩時間にスマホゲームを楽しんでいます。リズムゲームが特に好きです。</p>
+        </div>
+        <div class="hobby-card" data-hover>
+          <div class="hobby-icon">🚶</div>
+          <h3 data-i18n="hobby3-title">散歩</h3>
+          <p data-i18n="hobby3-desc">休日に近所を歩き回るのが気分転換になっています。季節の変化を感じながらのんびり歩くのが好きです。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- お問い合わせセクション -->
+  <section id="contact" class="">
+    <div class="container">
+      <h2 class="section-title" data-i18n="contact-title">お問い合わせ</h2>
+      <p class="contact-lead" data-i18n="contact-lead">お問い合わせは下記のメールアドレスまでお願いします。</p>
+      <div class="contact-info">
+        <a href="mailto:gh3961@gmail.com" class="contact-email">gh3961@gmail.com</a>
+        <div class="contact-required-box">
+          <p class="contact-required-title" data-i18n="contact-required-title">メール送信時は以下の内容をご記入ください</p>
+          <ul class="contact-required-list">
+            <li><span class="required-badge" data-i18n="required-badge">必須</span><span data-i18n="required-name">お名前</span></li>
+            <li><span class="required-badge" data-i18n="required-badge">必須</span><span data-i18n="required-email">メールアドレス</span></li>
+            <li><span class="required-badge" data-i18n="required-badge">必須</span><span data-i18n="required-message">お問い合わせの内容</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- フッター -->
+  <footer id="footer">
+    <div class="container">
+      <p class="footer-name">吉 順太</p>
+      <p class="footer-copy">&copy; 2026 Yoshi Junta. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

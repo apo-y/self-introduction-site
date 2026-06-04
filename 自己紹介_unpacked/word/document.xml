@@ -1,0 +1,4491 @@
+<?xml version="1.0" encoding="UTF-8"?><w:document xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex" xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex" xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex" xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex" xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink" xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:oel="http://schemas.microsoft.com/office/2019/extlst" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml" xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du" xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash" xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du wp14">
+  <w:body>
+    <w:p w14:paraId="6E9EDEA6" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:spacing w:after="80"/>
+        <w:jc w:val="center"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Arial"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="1F3864"/>
+          <w:sz w:val="48"/>
+          <w:szCs w:val="48"/>
+        </w:rPr>
+        <w:t>自己紹介Webサイト</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="5FD071E6" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:spacing w:after="60"/>
+        <w:jc w:val="center"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Arial"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="2E75B6"/>
+          <w:sz w:val="36"/>
+          <w:szCs w:val="36"/>
+        </w:rPr>
+        <w:t>要件定義書</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="5AAE7E76" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pBdr>
+          <w:bottom w:val="single" w:sz="8" w:space="1" w:color="4472C4"/>
+        </w:pBdr>
+        <w:spacing w:after="240"/>
+        <w:jc w:val="center"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Arial"/>
+          <w:color w:val="888888"/>
+          <w:sz w:val="22"/>
+          <w:szCs w:val="22"/>
+        </w:rPr>
+        <w:t>（Claude Codeカリキュラム 第1回）</w:t>
+      </w:r>
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblW w:w="9026" w:type="dxa"/>
+        <w:tblBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:insideH w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:insideV w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tblBorders>
+        <w:tblCellMar>
+          <w:left w:w="10" w:type="dxa"/>
+          <w:right w:w="10" w:type="dxa"/>
+        </w:tblCellMar>
+        <w:tblLook w:val="0000" w:firstRow="0" w:lastRow="0" w:firstColumn="0" w:lastColumn="0" w:noHBand="0" w:noVBand="0"/>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="2260"/>
+        <w:gridCol w:w="6766"/>
+      </w:tblGrid>
+      <w:tr w:rsidR="00B95C69" w14:paraId="6229126E" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="73366302" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>作成日</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="08814462" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>2026年4月7日</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="0402E26C" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="5CB4F3F4" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>対象サイト</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="24FFCA5C" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>吉 順太 自己紹介Webサイト</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="42F3FF9F" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="7DB50925" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>使用ツール</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="252CCE53" w14:textId="1465729A" w:rsidR="00B95C69" w:rsidRPr="00351A17" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>Claude Code</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="1382F3F8" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="25A25CD1" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>バージョン</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="60CF8089" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>1.0</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p w14:paraId="21D62FA9" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00B95C69">
+      <w:pPr>
+        <w:spacing w:before="80" w:after="80"/>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="30EF3392" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="1"/>
+        <w:pBdr>
+          <w:bottom w:val="single" w:sz="6" w:space="1" w:color="4472C4"/>
+        </w:pBdr>
+      </w:pPr>
+      <w:r>
+        <w:t>1. プロジェクト概要</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="639A4553" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:spacing w:before="60" w:after="60"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Arial"/>
+        </w:rPr>
+        <w:t>本プロジェクトは、Claude Codeカリキュラム（第1回）に沿って、AIアシスタント「Claude Code」を活用し、HTML・CSS・JavaScriptで構成される自己紹介Webサイトを作成するものです。プログラミングの専門知識がなくても、AIとの対話によって本格的なWebサイトを構築できることを体験することを目的とします。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="30626076" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00B95C69">
+      <w:pPr>
+        <w:spacing w:before="80" w:after="80"/>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="491B6A81" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="1"/>
+        <w:pBdr>
+          <w:bottom w:val="single" w:sz="6" w:space="1" w:color="4472C4"/>
+        </w:pBdr>
+      </w:pPr>
+      <w:r>
+        <w:t>2. サイトオーナー情報</w:t>
+      </w:r>
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblW w:w="9026" w:type="dxa"/>
+        <w:tblBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:insideH w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:insideV w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tblBorders>
+        <w:tblCellMar>
+          <w:left w:w="10" w:type="dxa"/>
+          <w:right w:w="10" w:type="dxa"/>
+        </w:tblCellMar>
+        <w:tblLook w:val="0000" w:firstRow="0" w:lastRow="0" w:firstColumn="0" w:lastColumn="0" w:noHBand="0" w:noVBand="0"/>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="2260"/>
+        <w:gridCol w:w="6766"/>
+      </w:tblGrid>
+      <w:tr w:rsidR="00B95C69" w14:paraId="45DA3400" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="3BD1B653" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>氏名</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="774C515C" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>吉　順太</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="408E55A1" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="5F09CE52" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>職業</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="163D1654" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>会社員（事務職）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="57CE1877" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="2F77D569" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>趣味</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="2342E168" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>読書、スマホゲーム、散歩</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="63ED0C29" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="188D643A" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>連絡先種別</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="034AB421" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>お問い合わせフォーム</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p w14:paraId="53172F91" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00B95C69">
+      <w:pPr>
+        <w:spacing w:before="80" w:after="80"/>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="3B88B30E" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="1"/>
+        <w:pBdr>
+          <w:bottom w:val="single" w:sz="6" w:space="1" w:color="4472C4"/>
+        </w:pBdr>
+      </w:pPr>
+      <w:r>
+        <w:t>3. 学習目標</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="0649F0B6" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:spacing w:before="60" w:after="60"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Arial"/>
+        </w:rPr>
+        <w:t>本カリキュラムを通じて、以下の目標を達成します。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="5DA43AAD" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="a4"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="2"/>
+        </w:numPr>
+        <w:spacing w:before="40" w:after="40"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Arial"/>
+        </w:rPr>
+        <w:t>Claude CodeでのWeb開発の流れを理解すること</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="006BE069" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="a4"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="2"/>
+        </w:numPr>
+        <w:spacing w:before="40" w:after="40"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Arial"/>
+        </w:rPr>
+        <w:t>HTML・CSS・JavaScriptの基本的な構造と役割を学ぶこと</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="458CBC4A" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="a4"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="2"/>
+        </w:numPr>
+        <w:spacing w:before="40" w:after="40"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Arial"/>
+        </w:rPr>
+        <w:t>自己紹介サイトの作成を通じて個人Webサイト制作を体験すること</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="432039CD" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="a4"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="2"/>
+        </w:numPr>
+        <w:spacing w:before="40" w:after="40"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Arial"/>
+        </w:rPr>
+        <w:t>AIを活用したプログラミング手法を身につけること</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="46564763" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="a4"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="2"/>
+        </w:numPr>
+        <w:spacing w:before="40" w:after="40"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Arial"/>
+        </w:rPr>
+        <w:t>レスポンシブデザインの概念を理解すること</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="76FD799A" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00B95C69">
+      <w:pPr>
+        <w:spacing w:before="80" w:after="80"/>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="3C2F1CA6" w14:textId="77777777" w:rsidR="00351A17" w:rsidRDefault="00351A17">
+      <w:pPr>
+        <w:spacing w:before="80" w:after="80"/>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="7F64DB97" w14:textId="77777777" w:rsidR="00351A17" w:rsidRDefault="00351A17">
+      <w:pPr>
+        <w:spacing w:before="80" w:after="80"/>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="56B790B8" w14:textId="77777777" w:rsidR="00CB5C1E" w:rsidRDefault="00CB5C1E">
+      <w:pPr>
+        <w:spacing w:before="80" w:after="80"/>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="752F0493" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="1"/>
+        <w:pBdr>
+          <w:bottom w:val="single" w:sz="6" w:space="1" w:color="4472C4"/>
+        </w:pBdr>
+      </w:pPr>
+      <w:r>
+        <w:t>4. Webサイト基本要件</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="27CF7084" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="2"/>
+      </w:pPr>
+      <w:r>
+        <w:lastRenderedPageBreak/>
+        <w:t>4.1 サイト構造</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="5C1C4E32" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:spacing w:before="60" w:after="60"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Arial"/>
+        </w:rPr>
+        <w:t>本サイトは単一ページ（1ページ完結型）の自己紹介サイトとして設計します。ページ構成は以下の領域で構成されます。</w:t>
+      </w:r>
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblW w:w="9026" w:type="dxa"/>
+        <w:tblBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:insideH w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:insideV w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tblBorders>
+        <w:tblCellMar>
+          <w:left w:w="10" w:type="dxa"/>
+          <w:right w:w="10" w:type="dxa"/>
+        </w:tblCellMar>
+        <w:tblLook w:val="0000" w:firstRow="0" w:lastRow="0" w:firstColumn="0" w:lastColumn="0" w:noHBand="0" w:noVBand="0"/>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="2260"/>
+        <w:gridCol w:w="3383"/>
+        <w:gridCol w:w="3383"/>
+      </w:tblGrid>
+      <w:tr w:rsidR="00B95C69" w14:paraId="211360B8" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="4472C4"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="44F0B0A0" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="FFFFFF"/>
+                <w:sz w:val="22"/>
+                <w:szCs w:val="22"/>
+              </w:rPr>
+              <w:t>領域</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3383" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="4472C4"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="60B4C982" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="FFFFFF"/>
+                <w:sz w:val="22"/>
+                <w:szCs w:val="22"/>
+              </w:rPr>
+              <w:t>掲載内容</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3383" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="4472C4"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="12A362D6" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="FFFFFF"/>
+                <w:sz w:val="22"/>
+                <w:szCs w:val="22"/>
+              </w:rPr>
+              <w:t>備考</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="340846AB" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="7F72366D" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>ヘッダ領域</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3383" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="5B9EEDA8" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>サイト名・サイトオーナー名</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3383" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="7B101BD2" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>ページ最上部に固定</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="25B11D82" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="3C8BDFDE" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>ナビゲーション領域</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3383" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="5D182801" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>各セクションへのリンクメニュー</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3383" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="02C39ED6" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>スムーズスクロール対応</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="72D32752" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="16C5CCB0" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>メイン領域</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3383" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="3D4A38DB" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>氏名・職業の紹介・キャッチコピー</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3383" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="6373F6E2" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>視覚的に印象的なデザイン</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="796D30D6" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="29987239" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>コンテンツ領域</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3383" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="5862AAE1" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>趣味・自己紹介文・スキル等</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3383" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="5C426017" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>複数セクションに分割可</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="19748A58" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="6CF783D1" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>お問い合わせ領域</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3383" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="6E88CF5A" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>お問い合わせフォーム</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3383" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="1187953A" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>メール送信機能付き</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="09E6819D" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="26EC1542" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>フッタ領域</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3383" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="49F83CCC" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>コピーライト表記等</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3383" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="53414450" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>ページ最下部</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p w14:paraId="6B0721A0" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00B95C69">
+      <w:pPr>
+        <w:spacing w:before="80" w:after="80"/>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="0BA1DCCE" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>4.2 掲載コンテンツ</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="5BA0910B" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:spacing w:before="60" w:after="60"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Arial"/>
+        </w:rPr>
+        <w:t>サイトに掲載する情報を以下に定義します。</w:t>
+      </w:r>
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblW w:w="9026" w:type="dxa"/>
+        <w:tblBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:insideH w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:insideV w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tblBorders>
+        <w:tblCellMar>
+          <w:left w:w="10" w:type="dxa"/>
+          <w:right w:w="10" w:type="dxa"/>
+        </w:tblCellMar>
+        <w:tblLook w:val="0000" w:firstRow="0" w:lastRow="0" w:firstColumn="0" w:lastColumn="0" w:noHBand="0" w:noVBand="0"/>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="2260"/>
+        <w:gridCol w:w="6766"/>
+      </w:tblGrid>
+      <w:tr w:rsidR="00B95C69" w14:paraId="177485DB" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="4472C4"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="39E93467" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="FFFFFF"/>
+                <w:sz w:val="22"/>
+                <w:szCs w:val="22"/>
+              </w:rPr>
+              <w:t>項目</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="4472C4"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="428C325A" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="FFFFFF"/>
+                <w:sz w:val="22"/>
+                <w:szCs w:val="22"/>
+              </w:rPr>
+              <w:t>内容</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="16F404AD" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="6C3FF042" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>氏名</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="6BF0FBAD" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>吉　順太</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="22D79A7C" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="2A6418D2" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>職業</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="5D18FE10" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>会社員（事務職）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="7651683A" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="444E4563" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>趣味</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="09C8C59A" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>読書、スマホゲーム、散歩</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="5BC5505D" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="2C187D9F" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>連絡先</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="4297FCAD" w14:textId="66D7AD0F" w:rsidR="00B95C69" w:rsidRPr="00351A17" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>お問い合わせフォーム</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p w14:paraId="3BA8DF9E" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00B95C69">
+      <w:pPr>
+        <w:spacing w:before="80" w:after="80"/>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="58979673" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="1"/>
+        <w:pBdr>
+          <w:bottom w:val="single" w:sz="6" w:space="1" w:color="4472C4"/>
+        </w:pBdr>
+      </w:pPr>
+      <w:r>
+        <w:t>5. 機能要件</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="4A73A2C0" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>5.1 基本機能</w:t>
+      </w:r>
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblW w:w="9026" w:type="dxa"/>
+        <w:tblBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:insideH w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:insideV w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tblBorders>
+        <w:tblCellMar>
+          <w:left w:w="10" w:type="dxa"/>
+          <w:right w:w="10" w:type="dxa"/>
+        </w:tblCellMar>
+        <w:tblLook w:val="0000" w:firstRow="0" w:lastRow="0" w:firstColumn="0" w:lastColumn="0" w:noHBand="0" w:noVBand="0"/>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="595"/>
+        <w:gridCol w:w="2947"/>
+        <w:gridCol w:w="3931"/>
+        <w:gridCol w:w="1553"/>
+      </w:tblGrid>
+      <w:tr w:rsidR="00B95C69" w14:paraId="3ED87161" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="450" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="4472C4"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="51378BF2" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="FFFFFF"/>
+                <w:sz w:val="22"/>
+                <w:szCs w:val="22"/>
+              </w:rPr>
+              <w:t>No.</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3000" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="4472C4"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="5B00A7D7" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="FFFFFF"/>
+                <w:sz w:val="22"/>
+                <w:szCs w:val="22"/>
+              </w:rPr>
+              <w:t>機能名</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4000" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="4472C4"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="4333D6A5" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="FFFFFF"/>
+                <w:sz w:val="22"/>
+                <w:szCs w:val="22"/>
+              </w:rPr>
+              <w:t>説明</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1576" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="4472C4"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="36BE553A" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="FFFFFF"/>
+                <w:sz w:val="22"/>
+                <w:szCs w:val="22"/>
+              </w:rPr>
+              <w:t>優先度</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="2180EBD4" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="450" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="108271E1" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>F-01</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3000" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="77577DD5" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>自己紹介表示</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4000" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="72833DF3" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>氏名・職業・趣味を見やすく表示する</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1576" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="2FEC90EF" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>必須</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="244D1CEA" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="450" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="69E3F709" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>F-02</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3000" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="6988F7FF" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>お問い合わせフォーム</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4000" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="469EE8C6" w14:textId="066AB74A" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>名前・メールアドレス・メッセージ入力欄を設け、送信するとメールが届く</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1576" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="5954C66D" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>必須</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="11B2A15A" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="450" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="3D5B0444" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>F-03</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3000" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="67BF7493" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>ナビゲーションリンク</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4000" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="36E81D5F" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>ページ内の各セクションへスムーズスクロールで移動できる</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1576" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="01BB838E" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>必須</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="5FD26D21" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="450" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="0CE4A71C" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>F-04</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3000" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="3AEB8423" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>レスポンシブデザイン</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4000" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="7838F792" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>スマートフォン・タブレット・PCの各画面サイズで正常に表示される</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1576" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="3C7E9978" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>必須</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="4E2578DC" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="450" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="26B17158" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>F-05</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3000" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="0055F518" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>インタラクティブアニメーション</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4000" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="7CA84F10" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>ボタンクリック等のユーザー操作に応じてアニメーションが動作する</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1576" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="5FEE259A" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>推奨</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p w14:paraId="0E9A69B0" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00B95C69">
+      <w:pPr>
+        <w:spacing w:before="80" w:after="80"/>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="54D54FA4" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="2"/>
+      </w:pPr>
+      <w:r>
+        <w:lastRenderedPageBreak/>
+        <w:t>5.2 お問い合わせフォーム詳細</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="165D2417" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:spacing w:before="60" w:after="60"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Arial"/>
+        </w:rPr>
+        <w:t>お問い合わせフォームの仕様を以下の通り定義します。</w:t>
+      </w:r>
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblW w:w="9026" w:type="dxa"/>
+        <w:tblBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:insideH w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:insideV w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tblBorders>
+        <w:tblCellMar>
+          <w:left w:w="10" w:type="dxa"/>
+          <w:right w:w="10" w:type="dxa"/>
+        </w:tblCellMar>
+        <w:tblLook w:val="0000" w:firstRow="0" w:lastRow="0" w:firstColumn="0" w:lastColumn="0" w:noHBand="0" w:noVBand="0"/>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="2260"/>
+        <w:gridCol w:w="6766"/>
+      </w:tblGrid>
+      <w:tr w:rsidR="00B95C69" w14:paraId="651ECFA0" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="0E3E5436" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>入力項目</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="08314488" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>お名前（必須）、メールアドレス（必須）、メッセージ（必須）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="49C1D437" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="2314F46B" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>送信方法</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="75F16BCF" w14:textId="25C1C78B" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>formspreeを使用</w:t>
+            </w:r>
+            
+            
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="7C2EE7B4" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="2BF7311A" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>バリデーション</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="4523743B" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>必須項目の未入力チェック、メールアドレス形式チェック</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="15BD27DA" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="2E7BD04A" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>送信後動作</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="5EF26FF0" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>送信完了メッセージを表示する</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p w14:paraId="14AE8B9F" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00B95C69">
+      <w:pPr>
+        <w:spacing w:before="80" w:after="80"/>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="072F19CC" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="1"/>
+        <w:pBdr>
+          <w:bottom w:val="single" w:sz="6" w:space="1" w:color="4472C4"/>
+        </w:pBdr>
+      </w:pPr>
+      <w:r>
+        <w:t>6. 非機能要件</w:t>
+      </w:r>
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblW w:w="9026" w:type="dxa"/>
+        <w:tblBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:insideH w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:insideV w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tblBorders>
+        <w:tblCellMar>
+          <w:left w:w="10" w:type="dxa"/>
+          <w:right w:w="10" w:type="dxa"/>
+        </w:tblCellMar>
+        <w:tblLook w:val="0000" w:firstRow="0" w:lastRow="0" w:firstColumn="0" w:lastColumn="0" w:noHBand="0" w:noVBand="0"/>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="2260"/>
+        <w:gridCol w:w="6766"/>
+      </w:tblGrid>
+      <w:tr w:rsidR="00B95C69" w14:paraId="140CC7B7" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="4472C4"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="34FD6214" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="FFFFFF"/>
+                <w:sz w:val="22"/>
+                <w:szCs w:val="22"/>
+              </w:rPr>
+              <w:t>分類</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="4472C4"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="77A8713A" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="FFFFFF"/>
+                <w:sz w:val="22"/>
+                <w:szCs w:val="22"/>
+              </w:rPr>
+              <w:t>要件</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="589B8668" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="495684E2" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>パフォーマンス</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="17349DEF" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>ページ読み込みが3秒以内に完了すること</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="7AA55372" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="6180208A" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>対応ブラウザ</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="0B6D4965" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>Google Chrome最新版、Microsoft Edge最新版</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="3F61366D" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="337F3F9D" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>対応デバイス</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="33B845F9" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>PC（デスクトップ・ノート）、スマートフォン、タブレット</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="22AA66E8" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="0F71CCB1" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>デザイン</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="1BC654A8" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>モダンでシンプルなデザイン。視覚的に見やすく、読みやすいフォント・レイアウトを使用すること</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="7AB6C8B3" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="7E3A9CC2" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>アクセシビリティ</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="299CAD72" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>適切なフォントサイズ（本文14px以上）、十分なコントラスト比を確保すること</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p w14:paraId="513E7682" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00B95C69">
+      <w:pPr>
+        <w:spacing w:before="80" w:after="80"/>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="64554040" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="1"/>
+        <w:pBdr>
+          <w:bottom w:val="single" w:sz="6" w:space="1" w:color="4472C4"/>
+        </w:pBdr>
+      </w:pPr>
+      <w:r>
+        <w:t>7. 技術構成</w:t>
+      </w:r>
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblW w:w="9026" w:type="dxa"/>
+        <w:tblBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:insideH w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:insideV w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tblBorders>
+        <w:tblCellMar>
+          <w:left w:w="10" w:type="dxa"/>
+          <w:right w:w="10" w:type="dxa"/>
+        </w:tblCellMar>
+        <w:tblLook w:val="0000" w:firstRow="0" w:lastRow="0" w:firstColumn="0" w:lastColumn="0" w:noHBand="0" w:noVBand="0"/>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="2260"/>
+        <w:gridCol w:w="6766"/>
+      </w:tblGrid>
+      <w:tr w:rsidR="00B95C69" w14:paraId="0336A6A0" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="4472C4"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="358ECE16" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="FFFFFF"/>
+                <w:sz w:val="22"/>
+                <w:szCs w:val="22"/>
+              </w:rPr>
+              <w:t>項目</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="4472C4"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="4284FEFA" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="FFFFFF"/>
+                <w:sz w:val="22"/>
+                <w:szCs w:val="22"/>
+              </w:rPr>
+              <w:t>採用技術・ツール</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="63BC0717" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="62A2E785" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>開発言語</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="1E98B748" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>HTML5 / CSS3 / JavaScript（ES6+）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00351A17" w14:paraId="25261DE6" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="3F68F790" w14:textId="2A8E0DD4" w:rsidR="00351A17" w:rsidRDefault="00351A17">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>AIアシスタント</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="38EE32F8" w14:textId="13D8F6AD" w:rsidR="00351A17" w:rsidRDefault="00351A17">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>Claude Code</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00351A17" w14:paraId="3200CDE1" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="4255D72C" w14:textId="0284D48F" w:rsidR="00351A17" w:rsidRDefault="00351A17">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>ローカルサーバー</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="722C8BEC" w14:textId="3E1DB970" w:rsidR="00351A17" w:rsidRDefault="00351A17">
+            
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>npx serve（開発・確認用）</w:t>
+            </w:r>
+            
+            
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00351A17" w14:paraId="1C3EE751" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="63E6EF00" w14:textId="164CC534" w:rsidR="00351A17" w:rsidRDefault="00351A17">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>メール送信</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="2D6BD108" w14:textId="29BB7B02" w:rsidR="00351A17" w:rsidRDefault="00351A17">
+            
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t xml:space="preserve">formspree </w:t>
+            </w:r>
+            
+            
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00351A17" w14:paraId="379D4273" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2260" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="343CC5E0" w14:textId="530C0A51" w:rsidR="00351A17" w:rsidRDefault="00351A17">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>ファイル構成</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="6766" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="1A7FE5BD" w14:textId="36D98203" w:rsidR="00351A17" w:rsidRPr="00351A17" w:rsidRDefault="00351A17">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>index.html / styles.css / script.js（基本構成）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p w14:paraId="6F9C7010" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00B95C69">
+      <w:pPr>
+        <w:spacing w:before="80" w:after="80"/>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="1B527C56" w14:textId="77777777" w:rsidR="00CB5C1E" w:rsidRDefault="00CB5C1E">
+      <w:pPr>
+        <w:spacing w:before="80" w:after="80"/>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="5F840B26" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="1"/>
+        <w:pBdr>
+          <w:bottom w:val="single" w:sz="6" w:space="1" w:color="4472C4"/>
+        </w:pBdr>
+      </w:pPr>
+      <w:r>
+        <w:t>8. 開発ステップ</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="67AC9C06" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:spacing w:before="60" w:after="60"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Arial"/>
+        </w:rPr>
+        <w:t>本カリキュラムは以下のステップで進めます。</w:t>
+      </w:r>
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblW w:w="9026" w:type="dxa"/>
+        <w:tblBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:insideH w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:insideV w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tblBorders>
+        <w:tblCellMar>
+          <w:left w:w="10" w:type="dxa"/>
+          <w:right w:w="10" w:type="dxa"/>
+        </w:tblCellMar>
+        <w:tblLook w:val="0000" w:firstRow="0" w:lastRow="0" w:firstColumn="0" w:lastColumn="0" w:noHBand="0" w:noVBand="0"/>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="717"/>
+        <w:gridCol w:w="2436"/>
+        <w:gridCol w:w="4319"/>
+        <w:gridCol w:w="1554"/>
+      </w:tblGrid>
+      <w:tr w:rsidR="00B95C69" w14:paraId="4BBC1E0D" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="450" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="4472C4"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="63EA8F9C" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="FFFFFF"/>
+                <w:sz w:val="22"/>
+                <w:szCs w:val="22"/>
+              </w:rPr>
+              <w:t>Step</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2500" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="4472C4"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="3894300F" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="FFFFFF"/>
+                <w:sz w:val="22"/>
+                <w:szCs w:val="22"/>
+              </w:rPr>
+              <w:t>作業内容</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4500" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="4472C4"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="280487DE" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="FFFFFF"/>
+                <w:sz w:val="22"/>
+                <w:szCs w:val="22"/>
+              </w:rPr>
+              <w:t>Claude Codeへの指示例</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1576" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="4472C4"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="4472C4"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="50DD1003" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="FFFFFF"/>
+                <w:sz w:val="22"/>
+                <w:szCs w:val="22"/>
+              </w:rPr>
+              <w:t>成果物</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="75837116" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="450" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="0AD9C632" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>1</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2500" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="5F952E19" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>基本HTML作成</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4500" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="79166F49" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>「シンプルで美しい自己紹介Webサイトを作成してください。名前、職業、趣味、連絡先の情報を含むようにしてください。」</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1576" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="6CB84D89" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>index.html</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="3252B6AC" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="450" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="4E963D9F" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:lastRenderedPageBreak/>
+              <w:t>2</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2500" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="74C6D480" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>動作確認</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4500" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="0AD3273E" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>ブラウザでプレビュー確認（npx serve . を使用）</w:t>
+            </w:r>
+            
+            
+            
+            
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1576" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="619528FF" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>表示確認</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="31B40966" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="450" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="2A36BDE0" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>3</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2500" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="111F089A" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>CSS追加</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4500" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="6E99C7B2" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>「モダンでレスポンシブなCSSを追加して、サイトをもっと魅力的にしてください。」</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1576" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="1C8EEA02" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>styles.css</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="6C51463C" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="450" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="62D94A25" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>4</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2500" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="44FE6135" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>JavaScript追加</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4500" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="6DE3FA14" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>「ボタンをクリックすると楽しいアニメーションが表示されるようにしてください。」</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1576" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="5DFDCA93" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>script.js</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="1AB591CF" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="450" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="05006E07" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>5</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2500" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="7C89AA54" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>フォーム実装</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4500" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="485843AA" w14:textId="78D3E7DC" w:rsidR="00B95C69" w:rsidRPr="00CB5C1E" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>「お問い合わせフォーム</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="ＭＳ 明朝" w:eastAsia="ＭＳ 明朝" w:hAnsi="ＭＳ 明朝" w:cs="ＭＳ 明朝" w:hint="eastAsia"/>
+              </w:rPr>
+              <w:t>の</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>追加</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="ＭＳ 明朝" w:eastAsia="ＭＳ 明朝" w:hAnsi="ＭＳ 明朝" w:cs="ＭＳ 明朝" w:hint="eastAsia"/>
+              </w:rPr>
+              <w:t>。</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1576" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="7D28A101" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>フォーム機能</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B95C69" w14:paraId="7FC69C27" w14:textId="77777777">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="450" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="42A78226" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>6</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2500" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="2F38BE61" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+                <w:b/>
+                <w:bCs/>
+              </w:rPr>
+              <w:t>改善・仕上げ</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4500" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="2EEC4929" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>「よりプロフェッショナルで現代的なデザインに変更してください。」</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1576" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:left w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:bottom w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+              <w:right w:val="single" w:sz="1" w:space="0" w:color="CCCCCC"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+            <w:tcMar>
+              <w:top w:w="80" w:type="dxa"/>
+              <w:left w:w="120" w:type="dxa"/>
+              <w:bottom w:w="80" w:type="dxa"/>
+              <w:right w:w="120" w:type="dxa"/>
+            </w:tcMar>
+          </w:tcPr>
+          <w:p w14:paraId="39BF6D08" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="Arial"/>
+              </w:rPr>
+              <w:t>完成版</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p w14:paraId="0161729E" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00B95C69">
+      <w:pPr>
+        <w:spacing w:before="80" w:after="80"/>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="1276C0FD" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="1"/>
+        <w:pBdr>
+          <w:bottom w:val="single" w:sz="6" w:space="1" w:color="4472C4"/>
+        </w:pBdr>
+      </w:pPr>
+      <w:r>
+        <w:t>9. 振り返りポイント</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="70D6561E" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:spacing w:before="60" w:after="60"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Arial"/>
+        </w:rPr>
+        <w:t>開発完了後、以下の観点で振り返りを行います。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="69B2A8AE" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="a4"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="2"/>
+        </w:numPr>
+        <w:spacing w:before="40" w:after="40"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Arial"/>
+        </w:rPr>
+        <w:t>各デバイスサイズ（PC・スマートフォン・タブレット）で正しく表示されるか</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="7F3DD0E2" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="a4"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="2"/>
+        </w:numPr>
+        <w:spacing w:before="40" w:after="40"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Arial"/>
+        </w:rPr>
+        <w:t>アニメーション・インタラクション要素が正常に動作するか</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="01837CB2" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="a4"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="2"/>
+        </w:numPr>
+        <w:spacing w:before="40" w:after="40"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Arial"/>
+        </w:rPr>
+        <w:t>Claude Codeへの指示（プロンプト）の明確さについての気づき</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2C535F41" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="a4"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="2"/>
+        </w:numPr>
+        <w:spacing w:before="40" w:after="40"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Arial"/>
+        </w:rPr>
+        <w:t>HTML・CSS・JavaScriptのそれぞれの役割を説明できるか</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="157A0900" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00B95C69">
+      <w:pPr>
+        <w:spacing w:before="80" w:after="80"/>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="05B7EF73" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="1"/>
+        <w:pBdr>
+          <w:bottom w:val="single" w:sz="6" w:space="1" w:color="4472C4"/>
+        </w:pBdr>
+      </w:pPr>
+      <w:r>
+        <w:t>10. 備考</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="7C69D193" w14:textId="77777777" w:rsidR="00B95C69" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:spacing w:before="60" w:after="60"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Arial"/>
+        </w:rPr>
+        <w:t>本要件定義書はカリキュラム学習用として作成したものです。実際の開発過程でClaude Codeとの対話により仕様が変化することがあります。変更が生じた場合は本書を適宜更新してください。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="0299DED8" w14:textId="7472EA2A" w:rsidR="00B95C69" w:rsidRDefault="00B95C69">
+      <w:pPr>
+        <w:spacing w:before="60" w:after="60"/>
+      </w:pPr>
+    </w:p>
+    <w:sectPr w:rsidR="00B95C69">
+      <w:footerReference w:type="default" r:id="rId7"/>
+      <w:pgSz w:w="11906" w:h="16838"/>
+      <w:pgMar w:top="1440" w:right="1440" w:bottom="1440" w:left="1440" w:header="708" w:footer="708" w:gutter="0"/>
+      <w:cols w:space="720"/>
+      <w:docGrid w:linePitch="360"/>
+    </w:sectPr>
+  </w:body>
+</w:document>

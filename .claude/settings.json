@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "shell": "bash",
+            "statusMessage": "Gitに自動反映中...",
+            "command": "git add -A; if ! git diff --cached --quiet; then git commit -q -m \"auto: ファイル自動更新 $(date '+%Y-%m-%d %H:%M:%S')\" && git push -q origin HEAD; fi 2>/dev/null || true"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -3,6 +3,10 @@
 // ===== 多言語対応 =====
 const translations = {
   ja: {
+    'name-full':              '吉 順太',
+    'hero-name-first':        '吉',
+    'hero-name-second':       '順太',
+    'avatar-initial':         '吉',
     'nav-home':               'ホーム',
     'nav-about':              '自己紹介',
     'nav-hobbies':            '趣味',
@@ -29,14 +33,19 @@ const translations = {
     'hobby3-title':           '散歩',
     'hobby3-desc':            '休日に近所を歩き回るのが気分転換になっています。季節の変化を感じながらのんびり歩くのが好きです。',
     'contact-title':          'お問い合わせ',
-    'contact-lead':           'お問い合わせは下記のメールアドレスまでお願いします。',
-    'contact-required-title': 'メール送信時は以下の内容をご記入ください',
-    'required-badge':         '必須',
-    'required-name':          'お名前',
-    'required-email':         'メールアドレス',
-    'required-message':       'お問い合わせの内容',
+    'contact-lead':           '問い合わせは以下のメールアドレスからお願いします。',
+    'contact-required-title': '※必須項目',
+    'contact-required-name':  '名前',
+    'contact-required-email': 'メールアドレス',
+    'contact-required-message': '問い合わせの内容',
+    'snow-on':                '雪のエフェクト：ON（押すとOFF）',
+    'snow-off':               '雪のエフェクト：OFF（押すとON）',
   },
   en: {
+    'name-full':              'Junta Yoshi',
+    'hero-name-first':        'Junta',
+    'hero-name-second':       'Yoshi',
+    'avatar-initial':         'J',
     'nav-home':               'Home',
     'nav-about':              'About',
     'nav-hobbies':            'Hobbies',
@@ -63,12 +72,13 @@ const translations = {
     'hobby3-title':           'Walking',
     'hobby3-desc':            'Taking walks around the neighborhood is a great way to refresh. I enjoy strolling at a leisurely pace while appreciating the changing seasons.',
     'contact-title':          'Contact',
-    'contact-lead':           'Please send your inquiries to the email address below.',
-    'contact-required-title': 'Please include the following in your email',
-    'required-badge':         'Required',
-    'required-name':          'Your Name',
-    'required-email':         'Email Address',
-    'required-message':       'Message',
+    'contact-lead':           'For inquiries, please email the address below.',
+    'contact-required-title': '* Required information',
+    'contact-required-name':  'Your name',
+    'contact-required-email': 'Your email address',
+    'contact-required-message': 'Details of your inquiry',
+    'snow-on':                'Snow effect: ON (press to turn off)',
+    'snow-off':               'Snow effect: OFF (press to turn on)',
   },
 };
 
@@ -172,7 +182,7 @@ const revealObserver = new IntersectionObserver(entries => {
   entries.forEach((entry, i) => {
     if (entry.isIntersecting) {
       // カード類は少しずつ遅延して出現
-      const delay = entry.target.closest('.hobbies-grid, .strengths')
+      const delay = entry.target.closest('.hobbies-grid')
         ? Array.from(entry.target.parentElement.children).indexOf(entry.target) * 100
         : 0;
       setTimeout(() => entry.target.classList.add('visible'), delay);
@@ -197,4 +207,106 @@ document.querySelectorAll('.hobby-card').forEach(card => {
     this.appendChild(ripple);
     ripple.addEventListener('animationend', () => ripple.remove());
   });
+});
+
+// ===== 雪エフェクト =====
+const snowToggle = document.getElementById('snow-toggle');
+const snowState  = snowToggle.querySelector('.snow-state');
+const snowCanvas = document.getElementById('snow-canvas');
+const snowCtx    = snowCanvas.getContext('2d');
+
+let snowWidth  = 0;
+let snowHeight = 0;
+let snowflakes = [];
+let snowFrame  = null;
+let snowLastTime = 0;
+
+function createSnowflake(y) {
+  const depth = Math.random(); // 0: 奥（小さく遅い）〜 1: 手前（大きく速い）
+  return {
+    x: Math.random() * snowWidth,
+    y,
+    radius:  1.2 + depth * 2.8,
+    speed:   30 + depth * 60,          // 落下速度（px/秒）
+    sway:    8 + Math.random() * 18,   // 横揺れの幅（px）
+    swayHz:  0.4 + Math.random() * 0.8,
+    phase:   Math.random() * Math.PI * 2,
+    opacity: 0.45 + depth * 0.45,
+  };
+}
+
+// 画面サイズに合わせてキャンバスと雪の数を調整
+function resizeSnow() {
+  const ratio = Math.min(window.devicePixelRatio || 1, 2);
+  const prevWidth = snowWidth;
+  snowWidth  = window.innerWidth;
+  snowHeight = window.innerHeight;
+  snowCanvas.width  = Math.round(snowWidth * ratio);
+  snowCanvas.height = Math.round(snowHeight * ratio);
+  snowCtx.setTransform(ratio, 0, 0, ratio, 0, 0);
+
+  if (prevWidth > 0) snowflakes.forEach(f => { f.x *= snowWidth / prevWidth; });
+  const count = Math.min(140, Math.round(snowWidth * snowHeight / 9000));
+  snowflakes.length = Math.min(snowflakes.length, count);
+  while (snowflakes.length < count) snowflakes.push(createSnowflake(Math.random() * snowHeight));
+}
+
+function drawSnow(time) {
+  // 別タブから戻ったときに雪が一気に飛ばないよう、経過時間に上限を設ける
+  const delta = Math.min((time - snowLastTime) / 1000, 0.05);
+  snowLastTime = time;
+
+  snowCtx.clearRect(0, 0, snowWidth, snowHeight);
+  // ライトモードは背景が白いため、見えるように淡い青の雪にする
+  snowCtx.fillStyle = document.body.classList.contains('dark') ? '#ffffff' : '#9db4ee';
+
+  snowflakes.forEach((flake, i) => {
+    flake.y += flake.speed * delta;
+    flake.phase += flake.swayHz * delta;
+    if (flake.y - flake.radius > snowHeight) {
+      flake = snowflakes[i] = createSnowflake(-5);
+    }
+    snowCtx.globalAlpha = flake.opacity;
+    snowCtx.beginPath();
+    snowCtx.arc(flake.x + Math.sin(flake.phase) * flake.sway, flake.y, flake.radius, 0, Math.PI * 2);
+    snowCtx.fill();
+  });
+
+  snowFrame = requestAnimationFrame(drawSnow);
+}
+
+function updateSnowButton(on) {
+  snowState.textContent = on ? 'ON' : 'OFF';
+  snowToggle.classList.toggle('is-on', on);
+  snowToggle.setAttribute('aria-label', translations[currentLang][on ? 'snow-on' : 'snow-off']);
+}
+
+function applySnow(on) {
+  updateSnowButton(on);
+  snowCanvas.classList.toggle('is-on', on);
+  if (on && snowFrame === null) {
+    resizeSnow();
+    snowLastTime = performance.now();
+    snowFrame = requestAnimationFrame(drawSnow);
+  } else if (!on && snowFrame !== null) {
+    cancelAnimationFrame(snowFrame);
+    snowFrame = null;
+  }
+}
+
+// 保存された設定を優先し、未設定なら「視差効果を減らす」設定の人だけOFFで始める
+const savedSnow = localStorage.getItem('snow');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+applySnow(savedSnow === 'on' || (savedSnow !== 'off' && !reduceMotion));
+
+snowToggle.addEventListener('click', () => {
+  const on = snowFrame === null;
+  applySnow(on);
+  localStorage.setItem('snow', on ? 'on' : 'off');
+});
+
+langToggle.addEventListener('click', () => updateSnowButton(snowFrame !== null));
+
+window.addEventListener('resize', () => {
+  if (snowFrame !== null) resizeSnow();
 });

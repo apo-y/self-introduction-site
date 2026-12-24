@@ -29,10 +29,13 @@
 </head>
 <body>
 
+  <!-- 雪エフェクト（装飾） -->
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
   <!-- ヘッダー -->
   <header id="header">
     <div class="header-inner">
-      <div class="logo">吉 順太</div>
+      <div class="logo" data-i18n="name-full">吉 順太</div>
       <nav>
         <ul class="nav-links">
           <li><a href="#hero" data-i18n="nav-home">ホーム</a></li>
@@ -42,6 +45,11 @@
           <li>
             <button class="theme-toggle" id="theme-toggle" aria-label="ダークモード切り替え">
               <span class="theme-icon">🌙</span>
+            </button>
+          </li>
+          <li>
+            <button class="snow-toggle" id="snow-toggle" type="button">
+              <span aria-hidden="true">❄️</span> <span class="snow-state">ON</span>
             </button>
           </li>
           <li>
@@ -59,7 +67,7 @@
   <section id="hero">
     <div class="hero-content">
       <p class="hero-greeting" data-i18n="hero-greeting">はじめまして</p>
-      <h1 class="hero-name">吉 <span>順太</span></h1>
+      <h1 class="hero-name"><span data-i18n="hero-name-first">吉</span> <span class="hero-name-accent" data-i18n="hero-name-second">順太</span></h1>
       <p class="hero-job" data-i18n="hero-job">会社員（事務職）</p>
       <p class="hero-catch" data-i18n="hero-catch">日々の業務を丁寧に。</p>
       <a href="#about" class="btn-primary" data-i18n="hero-btn">もっと知る</a>
@@ -78,7 +86,7 @@
       <div class="about-grid">
         <div class="about-avatar">
           <div class="avatar-circle">
-            <span class="avatar-initial">吉</span>
+            <span class="avatar-initial" data-i18n="avatar-initial">吉</span>
           </div>
         </div>
         <div class="about-text">
@@ -133,16 +141,18 @@
   <section id="contact" class="">
     <div class="container">
       <h2 class="section-title" data-i18n="contact-title">お問い合わせ</h2>
-      <p class="contact-lead" data-i18n="contact-lead">お問い合わせは下記のメールアドレスまでお願いします。</p>
+      <p class="contact-lead" data-i18n="contact-lead">問い合わせは以下のメールアドレスからお願いします。</p>
       <div class="contact-info">
-        <a href="mailto:gh3961@gmail.com" class="contact-email">gh3961@gmail.com</a>
-        <div class="contact-required-box">
-          <p class="contact-required-title" data-i18n="contact-required-title">メール送信時は以下の内容をご記入ください</p>
-          <ul class="contact-required-list">
-            <li><span class="required-badge" data-i18n="required-badge">必須</span><span data-i18n="required-name">お名前</span></li>
-            <li><span class="required-badge" data-i18n="required-badge">必須</span><span data-i18n="required-email">メールアドレス</span></li>
-            <li><span class="required-badge" data-i18n="required-badge">必須</span><span data-i18n="required-message">お問い合わせの内容</span></li>
-          </ul>
+        <div class="contact-card">
+          <p class="contact-email">gh3961@icloud.com</p>
+          <div class="contact-required">
+            <p class="contact-required-title" data-i18n="contact-required-title">※必須項目</p>
+            <ul class="contact-required-list">
+              <li data-i18n="contact-required-name">名前</li>
+              <li data-i18n="contact-required-email">メールアドレス</li>
+              <li data-i18n="contact-required-message">問い合わせの内容</li>
+            </ul>
+          </div>
         </div>
       </div>
     </div>
@@ -151,7 +161,7 @@
   <!-- フッター -->
   <footer id="footer">
     <div class="container">
-      <p class="footer-name">吉 順太</p>
+      <p class="footer-name" data-i18n="name-full">吉 順太</p>
       <p class="footer-copy">&copy; 2026 Yoshi Junta. All rights reserved.</p>
     </div>
   </footer>

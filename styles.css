@@ -35,14 +35,6 @@ body.dark .nav-links {
 body.dark #hero {
   background: linear-gradient(135deg, #1a1f3a 0%, #0f1117 60%, #2a1a0f 100%);
 }
-body.dark .form-group input,
-body.dark .form-group textarea {
-  border-color: rgba(255,255,255,0.15);
-}
-body.dark .form-group input:focus,
-body.dark .form-group textarea:focus {
-  border-color: var(--primary);
-}
 body.dark .theme-toggle {
   border-color: rgba(255,255,255,0.2);
 }
@@ -159,6 +151,47 @@ body.dark .lang-toggle:hover {
   color: var(--primary);
 }
 
+/* 雪エフェクトのON/OFFボタン */
+.snow-toggle {
+  background: none;
+  border: 1.5px solid rgba(79,110,247,0.3);
+  border-radius: 50px;
+  padding: 4px 12px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 700;
+  font-family: inherit;
+  color: var(--text-muted);
+  white-space: nowrap;
+  transition: background var(--transition), border-color var(--transition), color var(--transition);
+}
+.snow-state {
+  display: inline-block;
+  min-width: 2.2em;
+}
+body.dark .snow-toggle { border-color: rgba(255,255,255,0.2); }
+.snow-toggle:hover,
+body.dark .snow-toggle:hover { border-color: var(--primary); }
+.snow-toggle.is-on,
+body.dark .snow-toggle.is-on {
+  background: rgba(79,110,247,0.1);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+/* 雪エフェクト（ヘッダーより背面・クリックは透過） */
+#snow-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+#snow-canvas.is-on { opacity: 1; }
+
 /* ハンバーガーメニュー */
 .hamburger {
   display: none;
@@ -219,7 +252,7 @@ body.dark .lang-toggle:hover {
   opacity: 0;
   animation: fadeInUp 0.7s 0.35s ease forwards;
 }
-.hero-name span { color: var(--primary); }
+.hero-name .hero-name-accent { color: var(--primary); }
 
 .hero-job {
   font-size: 1.1rem;
@@ -427,62 +460,64 @@ body.dark .lang-toggle:hover {
   gap: 32px;
 }
 
-.contact-email {
-  display: inline-block;
-  font-size: 1.3rem;
-  font-weight: 700;
-  color: var(--primary);
-  background: var(--white);
-  padding: 16px 40px;
-  border-radius: 50px;
-  box-shadow: var(--shadow);
-  border: 2px solid rgba(79,110,247,0.2);
-  transition: transform var(--transition), box-shadow var(--transition), color var(--transition);
-}
-.contact-email:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 12px 32px rgba(79,110,247,0.25);
-  color: var(--primary-dark);
-}
-
-.contact-required-box {
+.contact-card {
   width: 100%;
   background: var(--white);
   border-radius: var(--radius);
-  padding: 28px 32px;
+  padding: 32px;
   box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
 }
 
+.contact-email {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--primary);
+  word-break: break-all;
+  margin: 0;
+}
+
+.contact-required {
+  width: 100%;
+  background: var(--bg);
+  border: 2px solid rgba(79,110,247,0.15);
+  border-radius: 10px;
+  padding: 20px 24px;
+}
 .contact-required-title {
   font-size: 0.9rem;
   font-weight: 700;
   color: var(--text-muted);
-  margin-bottom: 16px;
+  margin-bottom: 10px;
 }
-
 .contact-required-list {
+  list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 6px;
 }
 .contact-required-list li {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  font-size: 0.95rem;
+  position: relative;
+  padding-left: 18px;
   color: var(--text);
 }
+.contact-required-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--primary);
+}
 
-.required-badge {
-  display: inline-block;
-  background: #ef4444;
-  color: #fff;
-  font-size: 0.7rem;
-  font-weight: 700;
-  padding: 2px 8px;
-  border-radius: 4px;
-  min-width: 36px;
-  text-align: center;
+@media (max-width: 480px) {
+  .contact-card { padding: 24px 20px; }
+  .contact-email { font-size: 1.1rem; }
 }
 
 /* ===== フッター ===== */
@@ -575,5 +610,4 @@ body.dark .lang-toggle:hover {
 
 @media (max-width: 480px) {
   .hero-name { font-size: 3rem; }
-  .strengths { gap: 8px; }
 }

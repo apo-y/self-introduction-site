@@ -29,6 +29,8 @@
 </head>
 <body>
 
+  <a class="skip-link" href="#main" data-i18n="skip-link">メインコンテンツへスキップ</a>
+
   <!-- 雪エフェクト（装飾） -->
   <canvas id="snow-canvas" aria-hidden="true"></canvas>
 
@@ -37,18 +39,18 @@
     <div class="header-inner">
       <div class="logo" data-i18n="name-full">吉 順太</div>
       <nav>
-        <ul class="nav-links">
+        <ul class="nav-links" id="nav-links">
           <li><a href="#hero" data-i18n="nav-home">ホーム</a></li>
           <li><a href="#about" data-i18n="nav-about">自己紹介</a></li>
           <li><a href="#hobbies" data-i18n="nav-hobbies">趣味</a></li>
           <li><a href="#contact" data-i18n="nav-contact">お問い合わせ</a></li>
           <li>
-            <button class="theme-toggle" id="theme-toggle" aria-label="ダークモード切り替え">
-              <span class="theme-icon">🌙</span>
+            <button class="theme-toggle" id="theme-toggle" aria-label="ダークモード切り替え" aria-pressed="false">
+              <span class="theme-icon" aria-hidden="true">🌙</span>
             </button>
           </li>
           <li>
-            <button class="snow-toggle" id="snow-toggle" type="button">
+            <button class="snow-toggle" id="snow-toggle" type="button" aria-pressed="true">
               <span aria-hidden="true">❄️</span> <span class="snow-state">ON</span>
             </button>
           </li>
@@ -56,12 +58,14 @@
             <button class="lang-toggle" id="lang-toggle" aria-label="Switch to English">EN</button>
           </li>
         </ul>
-        <button class="hamburger" id="hamburger" aria-label="メニュー">
+        <button class="hamburger" id="hamburger" aria-label="メニュー" aria-expanded="false" aria-controls="nav-links">
           <span></span><span></span><span></span>
         </button>
       </nav>
     </div>
   </header>
+
+  <main id="main">
 
   <!-- ヒーローセクション -->
   <section id="hero">
@@ -118,17 +122,17 @@
       <h2 class="section-title" data-i18n="hobbies-title">趣味</h2>
       <div class="hobbies-grid">
         <div class="hobby-card" data-hover>
-          <div class="hobby-icon">📚</div>
+          <div class="hobby-icon" aria-hidden="true">📚</div>
           <h3 data-i18n="hobby1-title">読書</h3>
           <p data-i18n="hobby1-desc">ジャンルを問わず本を読むことが好きです。小説から実用書まで、新しい知識や世界観との出会いを楽しんでいます。</p>
         </div>
         <div class="hobby-card" data-hover>
-          <div class="hobby-icon">🎮</div>
+          <div class="hobby-icon" aria-hidden="true">🎮</div>
           <h3 data-i18n="hobby2-title">スマホゲーム</h3>
           <p data-i18n="hobby2-desc">通勤中や休憩時間にスマホゲームを楽しんでいます。リズムゲームが特に好きです。</p>
         </div>
         <div class="hobby-card" data-hover>
-          <div class="hobby-icon">🚶</div>
+          <div class="hobby-icon" aria-hidden="true">🚶</div>
           <h3 data-i18n="hobby3-title">散歩</h3>
           <p data-i18n="hobby3-desc">休日に近所を歩き回るのが気分転換になっています。季節の変化を感じながらのんびり歩くのが好きです。</p>
         </div>
@@ -138,7 +142,7 @@
 
 
   <!-- お問い合わせセクション -->
-  <section id="contact" class="">
+  <section id="contact" class="section">
     <div class="container">
       <h2 class="section-title" data-i18n="contact-title">お問い合わせ</h2>
       <p class="contact-lead" data-i18n="contact-lead">問い合わせは以下のメールアドレスからお願いします。</p>
@@ -157,6 +161,8 @@
       </div>
     </div>
   </section>
+
+  </main>
 
   <!-- フッター -->
   <footer id="footer">

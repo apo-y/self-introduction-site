@@ -11,6 +11,7 @@ const translations = {
     'nav-about':              '自己紹介',
     'nav-hobbies':            '趣味',
     'nav-contact':            'お問い合わせ',
+    'skip-link':              'メインコンテンツへスキップ',
     'hero-greeting':          'はじめまして',
     'hero-job':               '会社員（事務職）',
     'hero-catch':             '日々の業務を丁寧に。',
@@ -50,6 +51,7 @@ const translations = {
     'nav-about':              'About',
     'nav-hobbies':            'Hobbies',
     'nav-contact':            'Contact',
+    'skip-link':              'Skip to main content',
     'hero-greeting':          'Nice to meet you',
     'hero-job':               'Office Worker',
     'hero-catch':             'Handling daily tasks with care.',
@@ -116,6 +118,7 @@ function applyTheme(dark) {
   document.body.classList.toggle('dark', dark);
   themeIcon.textContent = dark ? '☀️' : '🌙';
   themeToggle.setAttribute('aria-label', dark ? 'ライトモードに切り替え' : 'ダークモードに切り替え');
+  themeToggle.setAttribute('aria-pressed', dark);
 }
 
 const rawTheme = localStorage.getItem('theme');
@@ -128,6 +131,7 @@ themeToggle.addEventListener('click', () => {
   const isDark = document.body.classList.toggle('dark');
   themeIcon.textContent = isDark ? '☀️' : '🌙';
   themeToggle.setAttribute('aria-label', isDark ? 'ライトモードに切り替え' : 'ダークモードに切り替え');
+  themeToggle.setAttribute('aria-pressed', isDark);
   localStorage.setItem('theme', isDark ? 'dark' : 'light');
 });
 
@@ -279,6 +283,7 @@ function updateSnowButton(on) {
   snowState.textContent = on ? 'ON' : 'OFF';
   snowToggle.classList.toggle('is-on', on);
   snowToggle.setAttribute('aria-label', translations[currentLang][on ? 'snow-on' : 'snow-off']);
+  snowToggle.setAttribute('aria-pressed', on);
 }
 
 function applySnow(on) {
